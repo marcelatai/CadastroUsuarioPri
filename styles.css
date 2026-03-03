@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f1f1;
+    width: 500px;
+    margin: auto;
+    padding-top: 18px;
+}
+main {
+    padding: 10px;
+    margin-top: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #c3d8f0;
+    color: #161616;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 6px;
+}
+h2 {
+    padding: 5px;
+    margin-top: 5px;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 8px;
+}
+input {
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    margin-bottom: 8px;
+}
+ /* == Remove as setas input ==*/
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+button {
+    margin-top: 12px;
+    padding: 12px 12px;
+    font-size: 16px;
+    background-color: #1941f1;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    display: block;
+    margin: 0 auto;
+}
+/* == Efeito ao passar o mouse == */
+button:hover {
+    background-color: #596297;
+}
